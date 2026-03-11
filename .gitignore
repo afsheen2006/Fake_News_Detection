@@ -1,0 +1,8 @@
+data.csv
+model.pkl
+vector.pkl
+__pycache__/
+.ipynb_checkpoints/
+data.csv
+*.pkl
+__pycache__/
